@@ -18,11 +18,10 @@ Centralizar e organizar scripts T-SQL reutilizáveis que atendem a demandas coti
 
 ## 🗂️ Estrutura e Organização
 
-O repositório é estruturado de forma modular, com um diretório principal (`SQL-EXPERIENCE`) que contém subpastas temáticas. 
+O repositório é estruturado de forma modular, com pastas temáticas. 
 Essa organização permite uma localização rápida do conhecimento, agrupando scripts por domínio de atuação:
 
 ```text
-SQL-EXPERIENCE/
 ├── ABSTRACT-70461/             # Estudos e resumos baseados na certificação 70-461
 ├── ALGORITMOS/                 # Implementações lógicas puras em T-SQL
 ├── BEST-PRACTICE-PERFORMANCE/  # Otimização de queries e boas práticas
@@ -31,6 +30,7 @@ SQL-EXPERIENCE/
 ├── LINKED-SERVER/              # Configuração e troubleshooting de servidores vinculados
 ├── SECURITY/                   # Gestão de permissões e segurança de acesso
 ├── SET-BASED-THINK/            # Exemplos de lógica baseada em conjuntos
+├── SQL-EXPERIENCE/             # Experiências de soluções complexas
 ├── TDE/                        # Implementação de Transparent Data Encryption
 ├── TEMPORAL-TABLES/            # Versionamento de dados com tabelas temporais
 ├── TROUBLESHOOTING-*/          # Séries de diagnóstico (CPU, IO, Memória, Logs, etc.)
@@ -55,6 +55,7 @@ Focado no diagnóstico e resolução de problemas críticos de infraestrutura e 
 - `TROUBLESHOOTING-EVENTS`: Rastreamento de eventos estendidos (Extended Events) e auditoria.
 - `TROUBLESHOOTING-OBJECTS`: Diagnóstico de problemas em objetos de banco de dados.
 - `TROUBLESHOOTING-SETTINGS`: Verificação e ajuste de configurações de instância e banco.
+- `TROUBLESHOOTING-SQL-SERVER-AGENT`: Situações reais de atuações e correções com SQL Server Agent.
 
 ### 🚀 Performance e Boas Práticas de Desenvolvimento
 Dedicado à escrita de código eficiente e otimização de consultas.
@@ -77,6 +78,7 @@ Soluções para comunicação com sistemas externos e movimentação de dados.
 ### 🏗️ Recursos Avançados e Soluções Específicas
 - `TEMPORAL-TABLES`: Implementação e consulta a Tabelas Temporais do sistema (System-Versioned Temporal Tables).
 - `DBA-OLD-SOLUTIONS`: Acervo de soluções legadas que ainda possuem valor operacional, histórico ou didático.
+- `SQL-EXPERIENCE`: Soluções de complexidade e adaptações para ambientes legados.
 
 ## 💡 Possíveis Casos de Uso
 
