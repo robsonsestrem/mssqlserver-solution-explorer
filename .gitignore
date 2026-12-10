@@ -3,6 +3,8 @@
 # -----------------------------------------------------------------------------
 *.ssmssqlproj
 *.ssmssln
+*.slnx
+*.sqlproj
 
 # -----------------------------------------------------------------------------
 # Arquivos de projeto SSDT / SQL Server Database Project (compatibilidade)
@@ -92,3 +94,8 @@ packages/
 node_modules/
 *.nupkg
 *.snupkg
+
+# -----------------------------------------------------------------------------
+# Dependencias externas baixadas. Nunca versionar codigo de terceiros.
+# -----------------------------------------------------------------------------
+external/.cache/

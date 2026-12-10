@@ -105,6 +105,16 @@ Soluções para comunicação com sistemas externos e movimentação de dados.
 3. **Navegue pela Janela "Solution Explorer"**: O SSMS exibirá a estrutura de pastas de forma organizada, permitindo a busca rápida por palavras-chave nos scripts.
 4. **Adapte e Teste**: Antes de executar qualquer script em ambientes de produção, revise os parâmetros, garanta que você compreende a lógica e teste em um ambiente de desenvolvimento ou homologação (sandbox).
 
+## Dependência externa
+
+A pasta `TROUBLESHOOTING-EVENTS` usa o `sp_WhoIsActive`, de Adam
+Machanic, sob GPLv3. O procedimento não é versionado aqui: é baixado da origem
+oficial para `external/.cache/` e instalado em `master`.
+
+Os exemplos são chamadas ao procedimento, sob a licença MIT deste projeto.
+
+Ver `THIRD-PARTY-NOTICES.md`.
+
 ## ⚠️ Observações Importantes e Limitações
 
 - **Ambiente de Teste**: Nenhum script deve ser executado em produção sem prévia revisão e validação em ambiente controlado.
