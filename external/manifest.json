@@ -1,0 +1,33 @@
+{
+  "manifestVersion": 1,
+  "repository": "mssqlserver-solution-explorer",
+  "lockFile": "manifest.lock.json",
+  "policy": {
+    "vendorThirdPartyCode": false,
+    "cacheDir": ".cache",
+    "requirePin": true,
+    "allowedRedistribution": ["permissive", "copyleft"],
+    "integrityWhenAvailable": false
+  },
+  "dependencies": [
+    {
+      "id": "sp-whoisactive",
+      "name": "sp_WhoIsActive",
+      "author": "Adam Machanic",
+      "origin": "https://github.com/amachanic/sp_whoisactive",
+      "branch": null,
+      "assets": ["sp_WhoIsActive.sql"],
+      "integrity": { "method": "none", "source": null },
+      "license": {
+        "spdx": "GPL-3.0-only",
+        "holder": "Adam Machanic",
+        "redistribution": "copyleft",
+        "evidence": "https://github.com/amachanic/sp_whoisactive"
+      },
+      "vendorized": false,
+      "deploy": { "target": "master", "mode": "idempotent", "order": 1 },
+      "usedBy": ["TROUBLESHOOTING-EVENTS"],
+      "notes": "GPLv3. Os exemplos deste repositorio apenas CHAMAM a procedure, o que nao e obra derivada. Nunca copiar trechos do codigo-fonte para dentro dos exemplos."
+    }
+  ]
+}

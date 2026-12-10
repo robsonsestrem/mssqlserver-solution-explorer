@@ -1,0 +1,12 @@
+{
+    "lockVersion":  1,
+    "resolvedAt":  "2026-12-10",
+    "dependencies":  [
+                         {
+                             "id":  "sp-whoisactive",
+                             "branch":  "master",
+                             "commit":  "40ac17b8e61a9ae8ead6410ec51c74a480636ea0",
+                             "resolvedAt":  "2026-12-10"
+                         }
+                     ]
+}
